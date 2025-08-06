@@ -1,0 +1,66 @@
+ *{
+     margin: 0;
+     padding: o;
+  }
+
+.parent{
+display: flex;
+ color: white;
+background-color: black;
+font-size: xx-large;
+font-weight: 300;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+span{
+    color: darkorange;
+    font-size: larger;
+}
+.m{
+    color: aliceblue;
+    background-color: rgb(79, 76, 76);
+    font-weight: 400vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: xx-large;
+}
+.kid{
+    display: flex;
+}
+.bg{
+    background-color: rgb(155, 153, 153);
+    height: 30vh;
+    width: 40%;
+}
+.parent2{
+    display: flex;
+}
+.left{
+     height: 80vh;
+    width: 70%;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.right{
+    height: 140vh;
+    width: 30%;
+    background-color: rgb(204, 200, 206);
+    font-size: larger;
+}
+hr{
+    margin-bottom: 50px;
+}
+hr{
+    margin-top: 50px;
+}
+.m{
+    color: orange;
+}
+.f{
+    color: orange;
+}
+.link{
+    color: orange;
+}

@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+nav {
+  height: 10vh;
+  width: 100%;
+  background-color: rgb(72, 206, 161);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+ul {
+  display: flex;
+  list-style: none;
+}
+li a {
+  padding: 1rem;
+  text-decoration: none;
+  color: black;
+}
+li a:hover {
+  color: black;
+  background-color: cadetblue;
+  border-radius: 50px;
+}
+.div {
+  background-image: url(../media/dubai\ i\ mg.webp);
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  font-size: 3rem;
+  height: 50vh;
+  width: 100%;
+}
+.c {
+  color: white;
+}
+.parent {
+  height: auto;
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+.part3 {
+  height: auto;
+  width: 30%;
+  background-color: aqua;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+.o {
+  text-align: center;
+}
